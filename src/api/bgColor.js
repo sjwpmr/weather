@@ -21,7 +21,7 @@
 const bgImage = (path) => `url(${path}) center/cover no-repeat`
 
 export const getColorByWeatherId = (weatherId) => {
-  if (weatherId === 800) return bgImage('/sun.png')
+  if (weatherId === 800) return bgImage('/sun.jpg')
 
   const group = Math.floor(weatherId / 100)
 
@@ -29,12 +29,12 @@ export const getColorByWeatherId = (weatherId) => {
     case 5: 
       return bgImage('/rain.png')
     case 6: // 눈
-      return bgImage('/snow.png')
+      return bgImage('/snow.gif')
 
     case 8: 
       return bgImage('/cloud.png')
     default:
-      return bgImage('/sun.png')
+      return bgImage('/sun.jpg')
   }
 }
 
